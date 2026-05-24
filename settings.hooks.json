@@ -1,0 +1,25 @@
+{
+  "//": "Reference: merge this hooks section into ~/.claude/settings.local.json",
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "permission_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -WindowStyle Hidden -File C:/Users/YOURNAME/.claude/toast-auth.ps1"
+          }
+        ]
+      },
+      {
+        "matcher": "idle_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -WindowStyle Hidden -File C:/Users/YOURNAME/.claude/toast-idle.ps1"
+          }
+        ]
+      }
+    ]
+  }
+}
